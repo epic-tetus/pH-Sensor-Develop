@@ -12,6 +12,7 @@
 | [docs/hw/parts_check.md](docs/hw/parts_check.md) | 부품 상태·가격·Nucleo 핀맵 |
 | [docs/hw/mcu_selection.md](docs/hw/mcu_selection.md) | MCU 재고·가격 비교 (양산: STM32G030K8T6) |
 | [docs/hw/phase1_pcb.md](docs/hw/phase1_pcb.md) | 1단계 캐리어 보드 PCB: 생성 방법·제작 파일(거버)·검증 결과·주문 전 확인 사항 |
+| [hardware/enclosure/README.md](hardware/enclosure/README.md) | 보충형 일체형 외함(OpenSCAD): 구조·출력 설정·조립·포팅·구매 부품 |
 | [hardware/phase1/BOM.csv](hardware/phase1/BOM.csv) | 1단계 BOM |
 | [firmware/README.md](firmware/README.md) | 펌웨어 구조, 테스트, 빌드 |
 | docs/datasheets/ | BOQU IOT-485-pH 매뉴얼, 외형 치수도 |
