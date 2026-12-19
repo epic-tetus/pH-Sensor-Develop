@@ -9,6 +9,7 @@
 | `core/` | Modbus 처리, 레지스터 맵, pH 계산·교정, 표준액 온도 보정, 측정 필터·안정 판정, 24시간 통계, 알람, 플래시 설정(이중 슬롯 + CRC) | 없음 (`hal.h`만 사용) |
 | `drivers/` | ADS1220(24비트 ADC), SHT40(하우징 습도) | 없음 (SPI·I2C 함수 포인터) |
 | `port/stm32g0/` | 클럭, USART1 RS485(하드웨어 DE + 수신 타임아웃), SPI1, I2C1, 플래시, 워치독, 비차단 ADC 샘플러, 메인 루프 | STM32G0 HAL |
+| `port/stm32f4/` | STM32F4DISCOVERY 개발 환경 시험용 포트 (가상 전극 모드) → [README](port/stm32f4/README.md) | STM32F4 HAL |
 | `test/` | 호스트 테스트 (가짜 HAL, 가상 전극) | 없음 |
 
 ## 호스트 테스트 (맥에서 바로 실행)
