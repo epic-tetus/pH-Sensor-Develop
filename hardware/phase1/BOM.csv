@@ -9,7 +9,7 @@ U6,VBIAS buffer opamp,OPA333AIDBVR,1,,DigiKey,check,price not verified
 U7,24-bit ADC,ADS1220IPWR,1,6.12,LCSC C48263 preferred,Active,DigiKey stock 0
 U8,LDO low noise 3.3V (analog),TPS7A2033PDBVR,1,0.19,DigiKey,Active,
 U9,Humidity/temp sensor,SHT40-AD1B-R2,1,1.42,DigiKey,Active,
-MCU,Dev board (prototype),NUCLEO-G031K8,1,20.13,DigiKey/RS KR,Active,production: STM32G031K8T6 1.66
+MCU,Dev board (prototype),NUCLEO-G031K8,1,20.13,DigiKey/RS KR,Active,production: STM32G030K8T6 1.41 (LCSC C431631 0.95@1k) - see docs/hw/mcu_selection.md
 D2,TVS 33V 600W,SMBJ33A-13-F,1,0.25,DigiKey,Active,alt SMBJ33CA-13-F
 D3,RS485 TVS,SM712.TCT,1,1.24,DigiKey,Active,
 D1,Reverse polarity schottky,SS16,1,0.05,LCSC,check,

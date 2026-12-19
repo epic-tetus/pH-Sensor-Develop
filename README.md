@@ -10,6 +10,7 @@
 | [docs/electrode_survey.md](docs/electrode_survey.md) | 보충형 전극 조사와 파일럿 후보 |
 | [docs/hw/phase1_circuit.md](docs/hw/phase1_circuit.md) | 1단계 회로 설계 |
 | [docs/hw/parts_check.md](docs/hw/parts_check.md) | 부품 상태·가격·Nucleo 핀맵 |
+| [docs/hw/mcu_selection.md](docs/hw/mcu_selection.md) | MCU 재고·가격 비교 (양산: STM32G030K8T6) |
 | [hardware/phase1/BOM.csv](hardware/phase1/BOM.csv) | 1단계 BOM |
 | [firmware/README.md](firmware/README.md) | 펌웨어 구조, 테스트, 빌드 |
 | docs/datasheets/ | BOQU IOT-485-pH 매뉴얼, 외형 치수도 |

@@ -40,11 +40,13 @@ python3 -m venv ~/.platformio/penv && ~/.platformio/penv/bin/pip install platfor
 cd firmware && ~/.platformio/penv/bin/pio run
 ```
 
+빌드 환경은 두 개입니다. `nucleo_g031k8`은 시제품 보드용이고, `g030k8`은 양산 MCU STM32G030K8T6용입니다. 같은 소스로 둘 다 빌드되며, NUCLEO-G031K8에서 g030k8 바이너리도 시험할 수 있습니다. 근거는 [`docs/hw/mcu_selection.md`](../docs/hw/mcu_selection.md)에 있습니다.
+
 ```bash
 cd firmware && ~/.platformio/penv/bin/pio run -t upload
 ```
 
-빌드 상태(2026-12-19): 컴파일·링크 성공, `-Wall -Wextra -Wdouble-promotion` 경고 0개. Flash 29.7 KB / 60 KB, RAM 3.2 KB / 8 KB.
+빌드 상태(2026-12-19): 컴파일·링크 성공, `-Wall -Wextra -Wdouble-promotion` 경고 0개. Flash 27.4 KB(G030은 26.7 KB) / 60 KB, RAM 3.1 KB / 8 KB.
 > ⚠ **실제 보드에서는 아직 돌려보지 않았습니다.** RS485 송수신, ADS1220·SHT40 통신, 플래시 저장은 보드가 도착하면 확인해야 합니다.
 
 - HAL 설정은 `port/stm32g0/stm32g0xx_hal_conf.h`를 씁니다. `platformio.ini`의 `custom_config_header = yes`가 없으면 PlatformIO가 모든 모듈을 켠 템플릿으로 조용히 바꿔 버립니다.

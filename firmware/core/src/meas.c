@@ -1,6 +1,8 @@
 #include "meas.h"
 
 #include <math.h>
+
+#include "fwmath.h"
 #include <string.h>
 
 void meas_reset(meas_win_t *w) { memset(w, 0, sizeof(*w)); }
@@ -52,7 +54,7 @@ float meas_std(const meas_win_t *w)
         float d = at(w, i) - m;
         s += d * d;
     }
-    return sqrtf(s / (float)(w->count - 1));
+    return fw_sqrtf(s / (float)(w->count - 1));
 }
 
 float meas_slope_per_sample(const meas_win_t *w)

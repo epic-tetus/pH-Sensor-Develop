@@ -119,6 +119,8 @@
 | 부품 | 상태 | @1 / @100 (USD) | 재고 | 비고 |
 |---|---|---|---|---|
 | **ST STM32G031K8T6** (TR) | Active | 2.75 / **1.66** (Cut Tape) | 0개 (리드타임 52주). 트레이 버전 qty 1 $2.85 | **LCSC C432203**: 1+ 약 $2.17–2.24, 100+ 약 $1.96, 250+ 약 $1.46 (스냅샷, [미검증]). 64 KB Flash / 8 KB RAM, LQFP32 |
+
+> **정정 (2026-12-19):** 위 "재고 0개"는 TR 형번 기준입니다. 트레이 형번은 DigiKey 재고 14,466개입니다. 재고·가격 비교 결과, 양산 MCU는 **STM32G030K8T6**(재고 7.3만 개, LCSC 1k $0.95, 핀 호환)로 바꿨습니다. → [mcu_selection.md](mcu_selection.md)
 | ST STM32G071KBT6 | 상태 [미검증] | 4.22 (구간 미표기) / [미검증] | [미검증] | 128 KB, USART 4개 |
 | ST STM32G0B1KBT6 | 상태 [미검증] | 2.56 (구간 미표기) / [미검증] | [미검증] | 128 KB, USB/FDCAN. 의외로 저렴함 |
 | **ST NUCLEO-G031K8** | Active | **20.13** (DigiKey) | 301 | element14 KR ₩32,392, RS KR ₩17,973 (참고가), LCSC C2970390. **디바이스마트는 검색 결과 0건, 엘레파츠는 [미검증]** |
@@ -162,7 +164,7 @@
 | 기준 전극 바이어스 | 1.25 V 기준전압 | REF3312AIDBZR | 1 | ~1.30 (추정, qty 1은 $2.23) | DigiKey |
 | 기준 버퍼 | 오피앰프 | OPA392DBVR (또는 범용 CMOS) | 1 | 1.88 | DigiKey (재고 없음, 2027-02 입고) |
 | ADC | 24-bit ΔΣ | ADS1220IPWR | 1 | 6.12 (LCSC 약 1.3–1.9) | **LCSC 권장** (DigiKey 재고 없음) |
-| MCU | Cortex-M0+ | STM32G031K8T6 | 1 | 1.66 | DigiKey / LCSC C432203 |
+| MCU | Cortex-M0+ | **STM32G030K8T6** (기존 G031K8T6) | 1 | 1.41 | DigiKey / LCSC C431631 |
 | 습도 | 센서 | SHT40-AD1B-R2 | 1 | 1.42 | DigiKey |
 | 플로팅 3.3 V | 저잡음 LDO | TPS7A2033PDBVR | 1 | 0.19 | DigiKey |
 | 절연 신호 | 2/1 아이솔레이터 | ISO7731DWR (또는 ISO6731DWR $1.63) | 1 | 1.97 | DigiKey |

@@ -2,6 +2,8 @@
 
 #include <math.h>
 
+#include "fwmath.h"
+
 #define CVD_A 3.9083e-3f
 #define CVD_B (-5.775e-7f)
 
@@ -12,7 +14,7 @@ float temp_rtd_to_c(float r_ohm, float r0)
     if (disc < 0.0f) {
         return NAN;
     }
-    return (-CVD_A + sqrtf(disc)) / (2.0f * CVD_B);
+    return (-CVD_A + fw_sqrtf(disc)) / (2.0f * CVD_B);
 }
 
 int temp_rtd_classify(float r_ohm, float r0)
