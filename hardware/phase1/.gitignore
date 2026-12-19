@@ -1,0 +1,8 @@
+# intermediate files (DSN/SES, ERC/DRC reports, netlist) - regenerate with ./build.sh
+build_logs/
+# Freerouting writes its own log folder in the working directory
+logs/
+# KiCad per-user view state
+kicad/*.kicad_prl
+kicad/*-backups/
+kicad/fp-info-cache

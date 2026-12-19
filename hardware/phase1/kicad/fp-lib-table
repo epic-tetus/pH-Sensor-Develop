@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "phase1")(type "KiCad")(uri "${KIPRJMOD}/phase1.pretty")(options "")(descr "Phase-1 custom footprints"))
+)
