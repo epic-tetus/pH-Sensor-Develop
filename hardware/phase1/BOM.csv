@@ -1,0 +1,23 @@
+ref,part,mpn,qty,unit_usd_100pcs,source,status,note
+U1,LDO 40V 3.3V (cable side),TPS7B6933QDBVRQ1,1,0.84,DigiKey,Active,TPS70933 is only 30V rated
+PS1,Isolated DC-DC 9-36V to 5V 1W 3kVDC,RSOK-2405SZ/H3,1,8.60,DigiKey/Mouser,Active,min load not verified
+U2,RS485 transceiver 3.3V failsafe,THVD1410DR,1,1.49,DigiKey,Active,
+U3,Digital isolator 2 fwd + 1 rev (default low),ISO7731FDWR,1,1.97,DigiKey,check,F variant availability to confirm; ISO7731DWR price used
+U4,Electrode buffer opamp fA bias,LMP7721MA/NOPB,1,6.27,DigiKey,Active,alt OPA392DBVR 1.88
+U5,Voltage reference 1.25V,REF3312AIDBZR,1,2.23,DigiKey,Active,qty1 price
+U6,VBIAS buffer opamp,OPA333AIDBVR,1,,DigiKey,check,price not verified
+U7,24-bit ADC,ADS1220IPWR,1,6.12,LCSC C48263 preferred,Active,DigiKey stock 0
+U8,LDO low noise 3.3V (analog),TPS7A2033PDBVR,1,0.19,DigiKey,Active,
+U9,Humidity/temp sensor,SHT40-AD1B-R2,1,1.42,DigiKey,Active,
+MCU,Dev board (prototype),NUCLEO-G031K8,1,20.13,DigiKey/RS KR,Active,production: STM32G031K8T6 1.66
+D2,TVS 33V 600W,SMBJ33A-13-F,1,0.25,DigiKey,Active,alt SMBJ33CA-13-F
+D3,RS485 TVS,SM712.TCT,1,1.24,DigiKey,Active,
+D1,Reverse polarity schottky,SS16,1,0.05,LCSC,check,
+F1,PTC resettable fuse 60V 100-200mA hold,TBD,1,0.25,,check,30V PTCs lack margin vs TVS clamp
+R9,RTD reference resistor 3.24k 0.1% 10ppm,TBD (0805 thin film),1,0.30,,check,
+R6,Glass input series 1M,0805,1,0.01,,,
+J1,4-pin terminal (V+ V- A B),TBD 5.08mm pluggable,1,0.40,,,
+J2,BNC panel jack isolated,TBD,1,1.50,,,shield = VBIAS not GND
+FB1,Ferrite bead 600R@100MHz 0603,TBD,1,0.03,,,
+-,Passives misc (caps resistors jumpers),-,1,2.00,,,estimate
+-,PCB 2-layer 80x60mm (100 pcs),-,1,1.50,,,estimate
